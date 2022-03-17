@@ -12,5 +12,6 @@ The design goals are:
 
 # Preview
 Below are some pictures of a first prototype. The whole design nicely fits into a "lunch box".
+![IMG_1479](https://user-images.githubusercontent.com/67114377/158777655-650df538-3a79-40d3-8766-86b82948c741.jpeg)
 
 
