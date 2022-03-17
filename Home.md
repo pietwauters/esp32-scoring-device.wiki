@@ -12,6 +12,12 @@ The design goals are:
 
 # Preview
 Below are some pictures of a first prototype. The whole design nicely fits into a "lunch box".
-![IMG_1479](https://user-images.githubusercontent.com/67114377/158777655-650df538-3a79-40d3-8766-86b82948c741.jpeg)
+To achieve the low cost, the lights modules are re-used to show coloured valid and non-valid hits (white cross), orange "mass" lights, cards and priority.
+The text module shows the score, the time, and the match count in an alternating way (when the timer is not running).
+
+
+![IMG_1479](https://user-images.githubusercontent.com/67114377/158803540-4b400d2e-2fd0-4227-8098-6f40d0ddb6f2.jpeg)
+![IMG_1482](https://user-images.githubusercontent.com/67114377/158803576-4c40cf8a-1e58-449a-ae27-d463768b2942.jpeg)
+![IMG_1479](https://user-images.githubusercontent.com/67114377/158803593-767e0081-f5d0-4907-9541-8ce2e07f4931.jpeg)
 
 
