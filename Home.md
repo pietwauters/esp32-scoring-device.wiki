@@ -17,9 +17,11 @@ The text module shows the score, the time, and the match count in an alternating
 
 
 ![IMG_1479](https://user-images.githubusercontent.com/67114377/158803540-4b400d2e-2fd0-4227-8098-6f40d0ddb6f2.jpeg)
+Valid lights
 ![IMG_1481](https://user-images.githubusercontent.com/67114377/158804410-3556347a-68bb-4cb7-8019-ab5dd7251755.jpeg)
+non-valid lights
 
 ![IMG_1482](https://user-images.githubusercontent.com/67114377/158803576-4c40cf8a-1e58-449a-ae27-d463768b2942.jpeg)
-
+internals of the device
 
 
