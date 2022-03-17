@@ -3,9 +3,14 @@ The goal of this project is to create a fully functional (according to FIE rules
 * Provide a platform to easily add extra features like (wireless) repeaters, connection to video refereeing systems, integrate in competition management systems, ...
 
 The design goals are:
-* As cheap as possible
-* Using only readily available components
+* Lowest possible cost (currently well below 25-30 €)
+* Using only readily available components and modules
 * Require limited expertise to assemble
 * Designed in a modular way such that depending on the need and available budgets, extra features can be added
-* Serve as a development platform for future "paperless competitions"
-* 
+* Serve as a development / experimentation platform for future "paperless competitions"
+* Possibility to integrate in fixed set-ups
+
+# Preview
+Below are some pictures of a first prototype. The whole design nicely fits into a "lunch box".
+
+
