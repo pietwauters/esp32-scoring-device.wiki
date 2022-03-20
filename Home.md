@@ -1,6 +1,7 @@
 # Introduction
 The goal of this project is to create a fully functional (according to FIE rules)  and feature rich (including timer, score, cards, priority, remote control, possibility to add repeaters ...) scoring device for fencing. There are number of related goals:
 * Provide a platform to easily add extra features like (wireless) repeaters, connection to video refereeing systems, integrate in competition management systems, ...
+* Cooperate with the worldwide fencing community to improve, share and test new ideas
 
 The design goals are:
 * Lowest possible cost (currently well below 25-30 €)
