@@ -11,6 +11,8 @@ The design goals are:
 * Serve as a development / experimentation platform for future "paperless competitions"
 * Possibility to integrate in fixed set-ups
 
+The entire design is centered around a ESP32 development module. This results in low cost with a lot of features like networking (Wifi) and BlueTooth, allowing the scoring device to be used in modern competitions.
+
 # Preview
 Below are some pictures of a first prototype. The whole design nicely fits into a "lunch box".
 To achieve the low cost, the lights modules are re-used to show coloured valid and non-valid hits (white cross), orange "mass" lights, cards and priority.
