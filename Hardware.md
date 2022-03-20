@@ -6,7 +6,7 @@ The device is built around an ESP32 development module. There are many modules r
 * 2x 33 Ohm resistor
 * Piezo buzzer
 * 2x WS2812B-64 led matrix
-* MAX7219 Dot matrix Module 4-in-1 LED Display module
+* MAX7219 Dot matrix Module 4-in-1 LED Display module (Optional)
 * 7x banana female connectors
 * 1 experimentation pcb (typical 10x5 cm)
 * wire
