@@ -26,10 +26,12 @@ Valid lights
 ![IMG_1481](https://user-images.githubusercontent.com/67114377/158804410-3556347a-68bb-4cb7-8019-ab5dd7251755.jpeg)
 non-valid lights
 
-![IMG_1482](https://user-images.githubusercontent.com/67114377/158803576-4c40cf8a-1e58-449a-ae27-d463768b2942.jpeg)
-internals of the device
 
 ![IMG_1788](https://user-images.githubusercontent.com/67114377/159157440-008f4df9-fd3d-4bf9-92de-e141e67cd8d1.jpeg)
 ![IMG_1787](https://user-images.githubusercontent.com/67114377/159157455-dc23bf66-928c-4145-b9d6-b0942653fee6.jpeg)
 ![IMG_1786](https://user-images.githubusercontent.com/67114377/159157462-a4bd6b05-2e80-4dff-87e0-0e1969084f33.jpeg)
+
+![IMG_1482](https://user-images.githubusercontent.com/67114377/158803576-4c40cf8a-1e58-449a-ae27-d463768b2942.jpeg)
+internals of the device
+
 
