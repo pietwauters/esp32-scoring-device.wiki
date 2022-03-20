@@ -1,0 +1,12 @@
+The device is built around an ESP32 development module. There are many modules readily available. When ordering, make sure you have a dual core version.Most of these device have a USB connector that can be used to program the device and supply power to the module.
+* ESP32 Development kit.
+* 2x 470uF Elco
+* 2x 100nF Cap
+* 5x 470 Ohm resistor
+* 2x 33 Ohm resistor
+* Piezo buzzer
+* 2x WS2812B-64 led matrix
+* MAX7219 Dot matrix Module 4-in-1 LED Display module
+* 7x banana female connectors
+* 1 experimentation pcb (typical 10x5 cm)
+* wire
