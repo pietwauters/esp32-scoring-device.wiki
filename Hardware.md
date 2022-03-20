@@ -11,4 +11,5 @@ The device is built around an ESP32 development module. There are many modules r
 * 1 experimentation pcb (typical 10x5 cm)
 * wire
 * A container (e.g. a lunch box)
+* Nuts and bolts or similar to fix modules into the container.
 * A USB cable + power adaptor (at least 5V-1A, 2A preferred)
