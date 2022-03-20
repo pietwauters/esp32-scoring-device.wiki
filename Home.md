@@ -20,16 +20,15 @@ The text module shows the score, the time, and the match count in an alternating
 To further reduce the cost, there are no buttons on the device. To achieve this, there is an automatic weapon detection mechanism: just connect the 2 fencers, make a double valid hit during 5 seconds, and the device will automatically detect which weapon is being used: epee, foil or sabre. Alternatively, the weapon can be selected using the mobile app.
 The remote control is an app running on any mobile device (tablet or phone). Currently only Android devices are supported.
 
+|Valid lights|non-valid lights|
+|:---:|:---:|
+|![IMG_1479](https://user-images.githubusercontent.com/67114377/158803540-4b400d2e-2fd0-4227-8098-6f40d0ddb6f2.jpeg)|![IMG_1481](https://user-images.githubusercontent.com/67114377/158804410-3556347a-68bb-4cb7-8019-ab5dd7251755.jpeg)|
 
-![IMG_1479](https://user-images.githubusercontent.com/67114377/158803540-4b400d2e-2fd0-4227-8098-6f40d0ddb6f2.jpeg)
-Valid lights
-![IMG_1481](https://user-images.githubusercontent.com/67114377/158804410-3556347a-68bb-4cb7-8019-ab5dd7251755.jpeg)
-non-valid lights
+Below set of images show Priority for Left, mass Light for the right fencer, Yellow and Red Cards for both fencers, and alternating the period, the score and the time.
 
-
-![IMG_1788](https://user-images.githubusercontent.com/67114377/159157440-008f4df9-fd3d-4bf9-92de-e141e67cd8d1.jpeg)
-![IMG_1787](https://user-images.githubusercontent.com/67114377/159157455-dc23bf66-928c-4145-b9d6-b0942653fee6.jpeg)
-![IMG_1786](https://user-images.githubusercontent.com/67114377/159157462-a4bd6b05-2e80-4dff-87e0-0e1969084f33.jpeg)
+|Showing Period|Showing Score|Showing Time|
+|:---:|:---:|:---:|
+|![IMG_1788](https://user-images.githubusercontent.com/67114377/159157440-008f4df9-fd3d-4bf9-92de-e141e67cd8d1.jpeg)|![IMG_1787](https://user-images.githubusercontent.com/67114377/159157455-dc23bf66-928c-4145-b9d6-b0942653fee6.jpeg)|![IMG_1786](https://user-images.githubusercontent.com/67114377/159157462-a4bd6b05-2e80-4dff-87e0-0e1969084f33.jpeg)|
 
 ![IMG_1482](https://user-images.githubusercontent.com/67114377/158803576-4c40cf8a-1e58-449a-ae27-d463768b2942.jpeg)
 internals of the device
