@@ -14,6 +14,8 @@ The design goals are:
 Below are some pictures of a first prototype. The whole design nicely fits into a "lunch box".
 To achieve the low cost, the lights modules are re-used to show coloured valid and non-valid hits (white cross), orange "mass" lights, cards and priority.
 The text module shows the score, the time, and the match count in an alternating way (when the timer is not running).
+The further reduce the cost, there are no buttons on the device. To achieve this, there is an automatic weapon detection mechanism: just connect the 2 fencers, make a double valid hit during 5 seconds, and the device will automatically detect which weapon is being used: epee, foil or sabre. Alternatively, the weapon can be selected using the mobile app.
+The remote control is an app running on any mobile device (tablet or phone). Currently only Android devices are supported.
 
 
 ![IMG_1479](https://user-images.githubusercontent.com/67114377/158803540-4b400d2e-2fd0-4227-8098-6f40d0ddb6f2.jpeg)
