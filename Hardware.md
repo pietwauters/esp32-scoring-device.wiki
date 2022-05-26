@@ -1,4 +1,4 @@
-The device is built around an ESP32 development module. There are many modules readily available. When ordering, make sure you have a dual core version.Most of these device have a USB connector that can be used to program the device and supply power to the module.
+The device is built around an ESP32 development module. There are many modules readily available. When ordering, make sure you have a dual core version. Most of these device have a USB connector that can be used to program the device and supply power to the module.
 * ESP32 Development kit.
 * 2x 470uF Elco
 * 2x 100nF Cap
@@ -12,4 +12,4 @@ The device is built around an ESP32 development module. There are many modules r
 * wire
 * A container (e.g. a lunch box)
 * Nuts and bolts or similar to fix modules into the container.
-* A USB cable + power adaptor (at least 5V-1A, 2A preferred)
+* A USB cable + power adapter (at least 5V-1A, 2A preferred)
