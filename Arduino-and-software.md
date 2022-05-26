@@ -11,5 +11,6 @@ I used the ESP32 Dev Module:
 * MD_MAX72xx
 
 ## Build and upload to the board
+gitclone the software repository into a folder of your choice. Open the .ino sketch in the IDE.
 Connect the board with a USB cable, build and upload.
 You might get connection errors.
