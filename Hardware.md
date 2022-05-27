@@ -15,5 +15,9 @@ The device is built around an ESP32 development module. There are many modules r
 * A USB cable + power adapter (at least 5V-1A, 2A preferred)
 ![Scoring device - page 1](https://user-images.githubusercontent.com/67114377/170581108-58636a4d-22a0-4c55-9714-df94955a8756.svg)
 
+On the image below you can see how I fitted everything on a small 5x7 cm experimentation board. The 470 Ohm resistors are hidden below the ESP32 Development module.
+
+![4527D27B-67B0-4FCA-A09D-0C2ABA072EB9](https://user-images.githubusercontent.com/67114377/170711548-79bfe633-4f44-410d-9c2e-7160654eb3f3.jpeg)
+
 
 I used Arduino for the software development. You will need to install the [ESP32 board support](https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/). 
