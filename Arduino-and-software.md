@@ -17,7 +17,7 @@ When you install the ESP32 Plugin, **DO NOT** use https://raw.githubusercontent.
 
 ## Build and upload to the board
 Gitclone the software repository into a folder of your choice. 
-[installation](https://www.arduino.cc/en/software)Open the .ino sketch in the IDE.
+Open the .ino sketch in the IDE.
 Connect the board with a USB cable, build and upload.
 
 If you have trouble connecting to the board, press the boot button on the right of the micro USB connector.
