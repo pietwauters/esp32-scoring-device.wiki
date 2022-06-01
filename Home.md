@@ -16,6 +16,8 @@ The design goals are:
 
 The entire design is build around a ESP32 development module. This results in low cost with a lot of features like networking (Wifi) and BlueTooth, allowing the scoring device to be used in modern competitions.
 
+The remote control is implemented as an application running on an Android mobile device.
+
 The device supports the RS422-FPA serial protocol and Cyrano (under development).
 Also unwillingness to fight (pasivité, non-combativité) is supported: 
 * there is a visualisation of the elapsed time with no hit 
