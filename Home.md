@@ -1,6 +1,9 @@
+# Keywords
+Low cost Scoring device for fencing  (escrime, esgrima, fechten, scherma)
+
 # Introduction
-The goal of this project is to create a fully functional (according to FIE rules)  and feature rich (including timer, score, cards, priority, remote control, possibility to add repeaters ...) scoring device for fencing. There are number of related goals:
-* Provide a platform to easily add extra features like (wireless) repeaters, connection to video refereeing systems, integrate in competition management systems, ...
+The goal of this project is to create a fully functional (according to [FIE](https://fie.org/fie/documents/rules) rules)  and feature rich (including timer, score, cards, priority, remote control, possibility to add repeaters ...) scoring device for fencing. There are number of related goals:
+* Provide a platform to easily add extra features like (wireless) repeaters, connection to video refereeing systems, integrate in competition management systems, provide data for repetition boards ...
 * Cooperate with the worldwide fencing community to improve, share and test new ideas
 
 The design goals are:
@@ -11,7 +14,12 @@ The design goals are:
 * Serve as a development / experimentation platform for future "paperless competitions"
 * Possibility to integrate in fixed set-ups
 
-The entire design is centered around a ESP32 development module. This results in low cost with a lot of features like networking (Wifi) and BlueTooth, allowing the scoring device to be used in modern competitions.
+The entire design is build around a ESP32 development module. This results in low cost with a lot of features like networking (Wifi) and BlueTooth, allowing the scoring device to be used in modern competitions.
+
+The device supports the RS422-FPA serial protocol and Cyrano (under development).
+Also unwillingness to fight (pasivité, non-combativité) is supported: 
+* there is a visualisation of the elapsed time with no hit 
+* P-cards can be shown on the device
 
 # Preview
 Below are some pictures of a first prototype. The whole design nicely fits into a "lunch box".
