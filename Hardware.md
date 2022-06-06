@@ -1,4 +1,6 @@
 The device is built around an ESP32 development module. There are many modules readily available. When ordering, make sure you have a dual core version. Most of these device have a USB connector that can be used to program the device and supply power to the module.
+## List of components:
+
 * ESP32 Development kit.
 * 2x 470uF Elco
 * 2x 100nF Cap
@@ -13,7 +15,12 @@ The device is built around an ESP32 development module. There are many modules r
 * A container (e.g. a lunch box)
 * Nuts and bolts or similar to fix modules into the container.
 * A USB cable + power adapter (at least 5V-1A, 2A preferred)
+
+## Schematics:
+
 ![Scoring device - page 1](https://user-images.githubusercontent.com/67114377/170581108-58636a4d-22a0-4c55-9714-df94955a8756.svg)
+
+## Real working example:
 
 On the image below you can see how I fitted everything on a small 5x7 cm experimentation board. The 470 Ohm resistors are hidden below the ESP32 Development module.
 
