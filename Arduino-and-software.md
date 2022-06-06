@@ -15,7 +15,7 @@ When you install the ESP32 Plugin, **DO NOT** use https://raw.githubusercontent.
 * Adafruit_NeoPixel
 * MD_MAX72xx
 
-## Build and upload to the board
+# Build and upload to the board
 Gitclone the software repository into a folder of your choice. 
 Open the .ino sketch in the IDE.
 Connect the board with a USB cable, build and upload.
