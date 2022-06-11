@@ -17,10 +17,17 @@ If you use the code as-is, the defaults are:
 * Passwd: 010419671
 
 ## Step2: Open the remote control app
-As soon as you press any button on the remote control, the text display will start to alternate between score, time and period.
-This shows that at least one remote control is connected to the device.
+
+![Screenshot_2022-05-29-17-35-57](https://user-images.githubusercontent.com/67114377/170878932-c83d6e90-8269-4dac-9e54-ed4ccc8a18f3.png)
+
+As soon as you press any button on the remote control, the text display will start to alternate between score, time and period. This shows that at least one remote control is connected to the device. 
+
+## Step3: Select Match type
+
 Select what type of match is happening using the "Mc" (short for match count) button. Pressing the Mc button will cycle between 
 * 1/1 (pools)
 * 1/3 (direct elimination (individual))
 * 1/9 (team events)
+
+
 
