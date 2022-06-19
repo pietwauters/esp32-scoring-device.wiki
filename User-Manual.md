@@ -45,10 +45,16 @@ If the score is equal, an extra minute is shown (and the text display will show 
 When the timer reaches zero again, the match is considered to be ended. The referee should press reset to go to the next bout.
 
 ### Individual Direct Elimination
-When the timer reaches zero at the end of the first or the second period, 
+When the timer reaches zero at the end of the first or the second 3 minute period, 1 minute is shown on the text display. The timer is stopped until the referee starts it. At the end of the one minute breaks, the device will automatically increase the period, and show 3 minutes.
+If at the end of the 3rd period, the score is equal, an extra minute is added. See also Pools.
 
 
 ### Team events
+At the end of every relay, the timer is reset to 3 minutes (cards that have been given during this relay will be cleared), and the period is incremented.
+If at the end of the 9th relay, the score is equal, and extra minute is added. See also Pools.
+
+## Non combativité (unwillingness to fight, passivity)
+The device has an extra timer for unwillingness to fight (UW2F). This is indicated by a "blue" bar in the middle of lights display. Every 10 seconds during which no hit was made, an extra led lights up. When the timers reaches 1 minute, the top of the bar lights up in red, to warn the referee that he should apply the unwillingness to fight rules.
 
 
 
