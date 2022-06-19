@@ -13,8 +13,12 @@ In this use case the remote control app is running on a device directly connecte
 Open the Wifi setting on your mobile device. Look for a network named EP32_XX (where XX is the number of the scoring machine) and connect to it using the provided password. (The password can be changed in the file FPA422Handler.cpp)
 If you use the code as-is, the defaults are:
 
-* SSID: ESP32_01
-* Passwd: 010419671
+|Network credentials|Example QR Code|
+|:---:|:---:|
+|**SSID:** ESP32_01 **Passwd:** 010419671|![Brooddoos1 (6)](https://user-images.githubusercontent.com/67114377/174474363-677fad91-ec61-445a-836b-4763d476634e.png)
+|
+
+
 
 ## Step2: Open the remote control app
 
@@ -28,6 +32,23 @@ Select what type of match is happening using the "Mc" (short for match count) bu
 * 1/1 (pools)
 * 1/3 (direct elimination (individual))
 * 1/9 (team events)
+
+## Step4: Fence!
+Use the remote to start / stop the timer, awards points, cards, ...
+
+When the timer is running, this is indicated by fast blinking of the ":". Only the time is shown. When the timer is not running, the ":" is steady, and the text display cycles between time, score and perid.
+
+When the timer reaches zero no more hits will be registered during 10 seconds. After this hits will be registered again normally. Next to this, the following will happen, depending on the type of bout you're in:
+
+### Pools
+If the score is equal, an extra minute is shown (and the text display will show x/1 to indicate this is the extra minute). The referee should press the Prio button to determine which side has priority. The scoring device will show an animation and indicate which side has priority (until prio is pressed again or the device is reset).
+When the timer reaches zero again, the match is considered to be ended. The referee should press reset to go to the next bout.
+
+### Individual Direct Elimination
+When the timer reaches zero at the end of the first or the second period, 
+
+
+### Team events
 
 
 
