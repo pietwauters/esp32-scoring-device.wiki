@@ -7,10 +7,10 @@ On foil or sabre, when **both** fencers are disconnected for a long time (more t
 
 # Use case 2: With remote control app connected to the scoring device access point
 
-In this use case the remote control app is running on a device directly connected to the scorings machine's access point. No other networking is involved.
+In this use case the remote control app is running on a device directly connected to the scoring machine's access point. No other networking is involved.
  
 ## Step1: Connect to Access Point
-Open the Wifi setting on your mobile device. Look for a network named EP32_XX (where XX is the number of the scoring machine) and connect to it using the provided password. (The password can be changed in the file FPA422Handler.cpp)
+Open the WiFi setting on your mobile device. Look for a network named ESP32_XX (where XX is the number of the scoring machine) and connect to it using the provided password. (The password can be changed in the file FPA422Handler.cpp)
 If you use the code as-is, the defaults are:
 
 |Network credentials|Example QR Code|
