@@ -36,7 +36,7 @@ Select what type of match is happening using the "Mc" (short for match count) bu
 ## Step4: Fence!
 Use the remote to start / stop the timer, awards points, cards, ...
 
-When the timer is running, this is indicated by fast blinking of the ":". Only the time is shown. When the timer is not running, the ":" is steady, and the text display cycles between time, score and perid.
+When the timer is running, this is indicated by fast blinking of the ":". Only the time is shown. When the timer is not running, the ":" is steady, and the text display cycles between time, score and period.
 
 When the timer reaches zero no more hits will be registered during 10 seconds. After this hits will be registered again normally. Next to this, the following will happen, depending on the type of bout you're in:
 
