@@ -41,6 +41,11 @@ Below set of images show Priority for Left, mass Light for the right fencer, Yel
 |:---:|:---:|:---:|
 |![IMG_1788](https://user-images.githubusercontent.com/67114377/159157440-008f4df9-fd3d-4bf9-92de-e141e67cd8d1.jpeg)|![IMG_1787](https://user-images.githubusercontent.com/67114377/159157455-dc23bf66-928c-4145-b9d6-b0942653fee6.jpeg)|![IMG_1786](https://user-images.githubusercontent.com/67114377/159157462-a4bd6b05-2e80-4dff-87e0-0e1969084f33.jpeg)|
 
+|P-Cards|Unwillingness 2 Fight timer|
+|:---:|:---:|
+|![IMG_1978_1](https://user-images.githubusercontent.com/67114377/183071277-3b0afda7-8f54-488c-aa60-8254e5643e96.jpg)|![IMG_1972_1](https://user-images.githubusercontent.com/67114377/183066501-cd1e9673-1876-4d81-89b1-b73248ab1819.jpg)|
+
+
 |Internals of the device being powered from a standard USB power bank.|
 |:---:|
 ![IMG_1482](https://user-images.githubusercontent.com/67114377/158803576-4c40cf8a-1e58-449a-ae27-d463768b2942.jpeg)
