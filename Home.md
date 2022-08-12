@@ -16,7 +16,7 @@ The design goals are:
 
 The entire design is build around a ESP32 development module. This results in low cost with a lot of features like networking (Wifi) and BlueTooth, allowing the scoring device to be used in modern competitions.
 
-The remote control is implemented as an application running on an Android mobile device.
+The remote control is implemented as an [application](https://github.com/pietwauters/remotecontrolapp) running on an Android mobile device.
 
 The device supports the RS422-FPA serial protocol and Cyrano (Ethernet Fencing Protocol 1.1).
 
