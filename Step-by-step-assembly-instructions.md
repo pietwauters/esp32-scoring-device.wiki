@@ -3,7 +3,11 @@ This section describes one possible example of assembling a complete scoring dev
 # What you need
 
 * Plastic box with transparent lid
-* Plywood (axbxc)
+* Plywood (axbxc) (size depends on the exact dimensions of your container)
+* Black paint
+* 8mm drill (to drill connector holes)
+* 3mm drill (for the mounting holes in the plywood)
+
 
 # Prepare baseboard
 
