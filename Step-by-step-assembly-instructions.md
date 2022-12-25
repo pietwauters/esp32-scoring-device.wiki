@@ -55,3 +55,12 @@ Optionally: paint the board black.
 # Assemble main PCB
 Start with the shortest components first: first the wire bridge, then the resistors, (optionally the female headers for the ESP32 module), then the 100nF capacitors, then BC337 transistor,(optionally the xh2.54 headers), then the 470uF capacitors and finally plug in the ESP32 module into the headers or solder it directly on the PCB.
 
+# Connect the led modules
+
+First, insert the wire leads of the xh2.54 female connectors through the base board such that the connector is at the back side of the board. Solder the wires to the modules.
+
+Using zip ties (or nuts and bolts), mount the modules onto the carrier board. I use little plastic spacers for the 8x8 lights panels as they are much thinner that the text 8x8x4 module.
+
+Using zip ties (or nuts and bolts), mount the main pcb onto the back side of carrier board.
+
+
