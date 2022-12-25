@@ -9,7 +9,17 @@ This section describes one possible example of assembling a complete scoring dev
 * 3mm drill (for the mounting holes in the plywood)
 * zip ties or mounting screws
 * PCB (see) or use an experimentation breadboard
-* electronics components
+    * Electronics components:
+    * ESP32 Development module 30 pins
+    * 5 x 470 Ohm resistor
+    * 2 x 33 Ohm resistor
+    * 1 x 1k Ohm resitor
+    * 1 npn transistor e.g. BC337
+    * 2x 100 nF decoupling capacitors
+    * 2x 470 uF electrolyte capacitors
+    * 1 wire (0 Ohm resistor)
+    * 1 Piëzo buzzer (with built-in oscillator DC powered
+    * 2 x 
 
 ![IMG_2659](https://user-images.githubusercontent.com/67114377/209471771-24b98806-e606-4bb6-a38e-2fbea0a06453.png)
 
