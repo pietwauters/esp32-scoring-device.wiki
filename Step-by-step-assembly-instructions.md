@@ -16,12 +16,21 @@ This section describes one possible example of assembling a complete scoring dev
 
 
 # Prepare baseboard
+
 In my case I had to chamfer the corners a bit to fit the board into the container. Indicate where to drill the mounting and wire pass through holes. I recommend you make a template and use a pin to punch little starting points in the plywood.
 
-![IMG_2662](https://user-images.githubusercontent.com/67114377/209472645-aeeb69e5-d36c-48aa-b7fd-d9a1df7485de.jpeg)
-![IMG_2663](https://user-images.githubusercontent.com/67114377/209472681-ca616faa-ed85-4183-978b-aa7708fd9973.jpeg)
+![IMG_2662 Medium](https://user-images.githubusercontent.com/67114377/209473142-b5588fd7-cfe8-4b86-83f8-2e674c0ac0d3.png)
 
+Clearly mark where you will have to drill the holes.
+![IMG_2663 Medium](https://user-images.githubusercontent.com/67114377/209473176-cafb1065-356d-4add-83ec-63e1146107e1.png)
 
+Drill the wholes:
+
+![IMG_2664 Medium](https://user-images.githubusercontent.com/67114377/209473196-2c1cb20c-e8e0-421f-a1f3-816ab0206760.png)
+
+![IMG_2665 Medium](https://user-images.githubusercontent.com/67114377/209473247-ae873ea7-e6f6-4e9a-b660-0712368938e4.png)
+
+Optionally: paint the board black.
 
 # Prepare container
 
