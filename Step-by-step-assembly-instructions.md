@@ -59,9 +59,9 @@ Tie the module with zip ties to the carrier board. Insert one tie through the PC
 ![IMG_2850 Small](https://user-images.githubusercontent.com/67114377/226127677-3d955ed0-cb26-43cd-9d96-f35dafae56dc.jpeg)
 
 
-## Connect the led modules
+## Mount the WS2812B led modules
 
-First, insert the wire leads of the xh2.54 female connectors through the base board such that the connector is at the back side of the board. Solder the wires to the modules.
+First, insert the wire leads of the xh2.54 female connectors through the base board such that the connector is at the back side of the board. Solder the wires to the modules such that they are not visible.
 
 ![IMG_3131 Medium](https://user-images.githubusercontent.com/67114377/226126386-a6a7189c-0780-4db5-a22b-056d2d4455fc.jpeg)
 ![IMG_2848 Medium](https://user-images.githubusercontent.com/67114377/226126664-b109035c-fd09-4263-bd4e-811a55599f84.jpeg)
@@ -74,6 +74,9 @@ I insert little plastic spacers between the carrier board and the 8x8 lights pan
 
 These are children's toys you can find at e.g. IKEA:[PYSSLA Beads](https://www.ikea.com/be/en/p/pyssla-beads-mixed-colours-50128572/?utm_source=google&utm_medium=surfaces&utm_campaign=shopping_feed&utm_content=free_google_shopping_clicks_ChildrensIKEA&gclid=Cj0KCQjwwtWgBhDhARIsAEMcxeDizeHesvdKxVqMLlQM_AbjpRi9WPYRn3vhttDQtcuPvP65t-UbcG0aApDFEALw_wcB)
 
+
+## Mount the buzzer
+Use Zip ties of nuts and bolts to mount the buzzer on the carrier board
 
 # Prepare container
 
