@@ -54,14 +54,17 @@ Some modules come with a little 5 pins header mounted. Unsolder it such that you
 ![IMG_3128 Medium 2](https://user-images.githubusercontent.com/67114377/226123240-84486d59-c51b-4ad7-8674-6d2b109af686.jpeg)![IMG_3129 Small](https://user-images.githubusercontent.com/67114377/226122892-b61f3f1f-e3ce-404a-9627-36d05da8b49b.jpeg)
 ![IMG_3130 Medium](https://user-images.githubusercontent.com/67114377/226123111-c60b1c0f-66f8-4f0d-ae26-382947744e81.jpeg)
 
+Tie the module with zip ties to the carrier board. Insert one tie through the PCB, then through the carrier board, and then use an other tie to close the connection from the bottom:
+
+![IMG_2850 Small](https://user-images.githubusercontent.com/67114377/226127677-3d955ed0-cb26-43cd-9d96-f35dafae56dc.jpeg)
+
+
 ## Connect the led modules
 
 First, insert the wire leads of the xh2.54 female connectors through the base board such that the connector is at the back side of the board. Solder the wires to the modules.
 
 ![IMG_3131 Medium](https://user-images.githubusercontent.com/67114377/226126386-a6a7189c-0780-4db5-a22b-056d2d4455fc.jpeg)
 ![IMG_2848 Medium](https://user-images.githubusercontent.com/67114377/226126664-b109035c-fd09-4263-bd4e-811a55599f84.jpeg)
-
-
 
 
 Using zip ties (or nuts and bolts), mount the modules onto the carrier board. 
