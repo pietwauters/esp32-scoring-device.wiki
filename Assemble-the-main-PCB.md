@@ -1,6 +1,5 @@
 Start with the shortest components first: 
-first the wire bridge, then the resistors, (optionally the female headers for the ESP32 module), then the 100nF capacitors, then BC337 transistor,(optionally the xh2.54 headers), then the 470uF capacitors and finally plug in the ESP32 module into the headers or solder it directly on the PCB.
-
+first the wire bridge(on the bottom side of the PCB), then the resistors, (optionally the female headers for the ESP32 module, you can solder the modules also directly on the main PCB), then the 100nF capacitors, then the BC337 transistor,(optionally the xh2.54 headers), then the 470uF capacitors and finally plug in the ESP32 module into the headers or solder it directly on the PCB.
 
 ![IMG_2828_2 Small](https://user-images.githubusercontent.com/67114377/226133511-2c64dd78-5289-4e0b-a120-e44d5ec29e10.jpeg)
 ![IMG_2831 Small](https://user-images.githubusercontent.com/67114377/226133518-ce37c87c-a4d8-420e-96d1-e90e0ce5202d.jpeg)
@@ -11,7 +10,9 @@ first the wire bridge, then the resistors, (optionally the female headers for th
 ![IMG_2839 Small](https://user-images.githubusercontent.com/67114377/226133743-9aae5cb1-47b5-4f02-8cfd-ac4a5218acdd.jpeg)
 
 
-
+As you can see, the lower part of the PBC is not populated with components. This part is for future use:
+* It allows to connect the module to a Favero FA-03/05/07 data port. 
+* There is also an easy connection to a Bluetooth serial module hc-06.
 
 
 
