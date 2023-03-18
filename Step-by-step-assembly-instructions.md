@@ -62,9 +62,15 @@ Some modules come with a little 5 pins header mounted. Unsolder it such that you
 ## Connect the led modules
 
 First, insert the wire leads of the xh2.54 female connectors through the base board such that the connector is at the back side of the board. Solder the wires to the modules.
+![IMG_3131 Medium](https://user-images.githubusercontent.com/67114377/226126386-a6a7189c-0780-4db5-a22b-056d2d4455fc.jpeg)
+
 
 Using zip ties (or nuts and bolts), mount the modules onto the carrier board. 
-I use little plastic spacers for the 8x8 lights panels as they are much thinner that the text 8x8x4 module. These are children's toys you can find at e.g. IKEA:[PYSSLA Beads](https://www.ikea.com/be/en/p/pyssla-beads-mixed-colours-50128572/?utm_source=google&utm_medium=surfaces&utm_campaign=shopping_feed&utm_content=free_google_shopping_clicks_ChildrensIKEA&gclid=Cj0KCQjwwtWgBhDhARIsAEMcxeDizeHesvdKxVqMLlQM_AbjpRi9WPYRn3vhttDQtcuPvP65t-UbcG0aApDFEALw_wcB)
+I insert little plastic spacers between the carrier board and the 8x8 lights panels as they are much thinner than the text 8x8x4 module.
+
+![IMG_2846 Small](https://user-images.githubusercontent.com/67114377/226126310-a9cca43b-091f-4692-bb40-1666e3031ecd.jpeg)
+
+These are children's toys you can find at e.g. IKEA:[PYSSLA Beads](https://www.ikea.com/be/en/p/pyssla-beads-mixed-colours-50128572/?utm_source=google&utm_medium=surfaces&utm_campaign=shopping_feed&utm_content=free_google_shopping_clicks_ChildrensIKEA&gclid=Cj0KCQjwwtWgBhDhARIsAEMcxeDizeHesvdKxVqMLlQM_AbjpRi9WPYRn3vhttDQtcuPvP65t-UbcG0aApDFEALw_wcB)
 
 
 # Prepare container
