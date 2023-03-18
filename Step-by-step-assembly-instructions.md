@@ -82,21 +82,15 @@ Use Zip ties of nuts and bolts to mount the buzzer on the carrier board
 
 
 ## Mount the main PCB to the back of the carrier board
-Use zip ties or nuts and bolts:
+Using zip ties (or nuts and bolts), mount the main pcb onto the back side of carrier board:
 
 ![IMG_3132 Medium](https://user-images.githubusercontent.com/67114377/226134277-18d9ba90-163d-4a6f-8953-bab086adbe4e.jpeg)
-![IMG_2859 Medium](https://user-images.githubusercontent.com/67114377/226134280-a20c340d-d980-451c-88b5-4e044974e046.jpeg)
-![IMG_3133 Medium](https://user-images.githubusercontent.com/67114377/226134355-a73fea6a-64c2-4d70-932f-b1cfe969b165.jpeg)
+![IMG_2859 Medium](https://user-images.githubusercontent.com/67114377/226134280-a20c340d-d980-451c-88b5-4e044974e046.jpeg)![IMG_3133 Medium](https://user-images.githubusercontent.com/67114377/226134355-a73fea6a-64c2-4d70-932f-b1cfe969b165.jpeg)
 
 
 
 # Prepare container
 
-# Assemble main PCB
-Start with the shortest components first: first the wire bridge, then the resistors, (optionally the female headers for the ESP32 module), then the 100nF capacitors, then BC337 transistor,(optionally the xh2.54 headers), then the 470uF capacitors and finally plug in the ESP32 module into the headers or solder it directly on the PCB.
 
-
-
-Using zip ties (or nuts and bolts), mount the main pcb onto the back side of carrier board.
 
 
