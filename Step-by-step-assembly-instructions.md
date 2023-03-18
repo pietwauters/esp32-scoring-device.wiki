@@ -86,6 +86,7 @@ Use zip ties or nuts and bolts:
 
 ![IMG_3132 Medium](https://user-images.githubusercontent.com/67114377/226134277-18d9ba90-163d-4a6f-8953-bab086adbe4e.jpeg)
 ![IMG_2859 Medium](https://user-images.githubusercontent.com/67114377/226134280-a20c340d-d980-451c-88b5-4e044974e046.jpeg)
+![IMG_3133 Medium](https://user-images.githubusercontent.com/67114377/226134355-a73fea6a-64c2-4d70-932f-b1cfe969b165.jpeg)
 
 
 
