@@ -9,6 +9,7 @@ first the wire bridge(on the bottom side of the PCB), then the resistors, (optio
 ![IMG_2838 Small](https://user-images.githubusercontent.com/67114377/226133699-8ab7cfa8-206c-4e6d-9d36-959c2e6969b2.jpeg)
 ![IMG_2839 Small](https://user-images.githubusercontent.com/67114377/226133743-9aae5cb1-47b5-4f02-8cfd-ac4a5218acdd.jpeg)
 
+As the buzzer I used comes with its own lead wires, I did not use an XH.54 connector for it. During mounting, I solder these leads directly to the PCB.
 
 As you can see, the lower part of the PBC is not populated with components. This part is for future use:
 * It allows to connect the module to a Favero FA-03/05/07 data port. 
