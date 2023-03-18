@@ -1,8 +1,8 @@
-This section describes one possible example of assembling a complete scoring device. The end result will look similar to below pictures.
+This section describes one possible example of assembling a complete scoring device. The end result will look similar to below pictures. The exact dimensions will depend on the plastic container you use. 
 
 # What you need
 
-* Plastic box with transparent lid
+* Plastic box with transparent lid (I use a transparent plastic organizer box with the following dimensions: 25cm X 14cm X 5cm)
 * Plywood (240x140x4 mm) (size depends on the exact dimensions of your container)
 * 2x piece of wood (18x26x120 mm)
 * (super) Glue
@@ -10,9 +10,9 @@ This section describes one possible example of assembling a complete scoring dev
 * 8mm drill (to drill connector holes)
 * 3mm drill (for the mounting holes in the plywood)
 * zip ties or mounting screws
-* PCB (see) or use an experimentation breadboard
+* PCB ([see](https://github.com/pietwauters/esp32_scoring_device_hardware)) or use an experimentation breadboard
 * Electronics components:
-    * ESP32 Development module 30 pins
+    * ESP32 Development module 30 pins (buy one with USB-C connector)
     * 5 x 470 Ohm resistors
     * 2 x 33 Ohm resistors
     * 1 x 1k Ohm resistor
@@ -20,10 +20,12 @@ This section describes one possible example of assembling a complete scoring dev
     * 2x 100nF decoupling capacitors
     * 2x 470uF electrolytic capacitors
     * 1 wire (0 Ohm resistor)
-    * 1 Piëzo buzzer (with built-in oscillator DC powered
+    * 1 Piëzo buzzer (with built-in oscillator DC powered)
     * 2x WS2812B-64 led matrix
     * MAX7219 Dot matrix Module 4-in-1 LED Display module (Optional)
     * 7x banana female connectors 
+    * Optional but highly recommended:[XH2.54](https://www.aliexpress.com/item/1005004837211340.html?spm=a2g0o.detail.0.0.1765VCl0VCl0gh&gps-id=pcDetailTopMoreOtherSeller&scm=1007.33416.274820.0&scm_id=1007.33416.274820.0&scm-url=1007.33416.274820.0&pvid=f262e67f-0190-44b5-82c4-3632e3be1a38&_t=gps-id:pcDetailTopMoreOtherSeller,scm-url:1007.33416.274820.0,pvid:f262e67f-0190-44b5-82c4-3632e3be1a38,tpp_buckets:668%232846%238116%232002&pdp_ext_f=%7B%22sku_id%22%3A%2212000030680678431%22%2C%22sceneId%22%3A%2223416%22%7D&pdp_npi=3%40dis%21EUR%210.88%210.57%21%21%21%21%21%40210323a616791585391593500e518f%2112000030680678431%21rec%21BE%21842192909) Cable Plug combinations: 3pins, 5 pins, 7 pins    
+
 * A USB cable + power adapter (at least 5V-1A, 2A preferred)
 
 
@@ -48,7 +50,15 @@ Drill the wholes:
 
 ![IMG_2665 Medium](https://user-images.githubusercontent.com/67114377/209473247-ae873ea7-e6f6-4e9a-b660-0712368938e4.png)
 
-Optionally: paint the board black.
+Optionally: paint the board black
+
+
+## MAX7219 Dot matrix Module:
+Some modules come with a little 5 pins header mounted. Unsolder it such that you can directly solder the 5 cables as shown in the images. (you may have to temporarily remove one led module to be be able to reach the pins)
+
+![IMG_3128 Medium 2](https://user-images.githubusercontent.com/67114377/226123240-84486d59-c51b-4ad7-8674-6d2b109af686.jpeg)![IMG_3129 Small](https://user-images.githubusercontent.com/67114377/226122892-b61f3f1f-e3ce-404a-9627-36d05da8b49b.jpeg)
+![IMG_3130 Medium](https://user-images.githubusercontent.com/67114377/226123111-c60b1c0f-66f8-4f0d-ae26-382947744e81.jpeg)
+
 
 # Prepare container
 
