@@ -59,17 +59,19 @@ Some modules come with a little 5 pins header mounted. Unsolder it such that you
 ![IMG_3128 Medium 2](https://user-images.githubusercontent.com/67114377/226123240-84486d59-c51b-4ad7-8674-6d2b109af686.jpeg)![IMG_3129 Small](https://user-images.githubusercontent.com/67114377/226122892-b61f3f1f-e3ce-404a-9627-36d05da8b49b.jpeg)
 ![IMG_3130 Medium](https://user-images.githubusercontent.com/67114377/226123111-c60b1c0f-66f8-4f0d-ae26-382947744e81.jpeg)
 
+## Connect the led modules
+
+First, insert the wire leads of the xh2.54 female connectors through the base board such that the connector is at the back side of the board. Solder the wires to the modules.
+
+Using zip ties (or nuts and bolts), mount the modules onto the carrier board. I use little plastic spacers for the 8x8 lights panels as they are much thinner that the text 8x8x4 module.
+https://www.ikea.com/be/en/p/pyssla-beads-mixed-colours-50128572/?utm_source=google&utm_medium=surfaces&utm_campaign=shopping_feed&utm_content=free_google_shopping_clicks_ChildrensIKEA&gclid=Cj0KCQjwwtWgBhDhARIsAEMcxeDizeHesvdKxVqMLlQM_AbjpRi9WPYRn3vhttDQtcuPvP65t-UbcG0aApDFEALw_wcB
 
 # Prepare container
 
 # Assemble main PCB
 Start with the shortest components first: first the wire bridge, then the resistors, (optionally the female headers for the ESP32 module), then the 100nF capacitors, then BC337 transistor,(optionally the xh2.54 headers), then the 470uF capacitors and finally plug in the ESP32 module into the headers or solder it directly on the PCB.
 
-# Connect the led modules
 
-First, insert the wire leads of the xh2.54 female connectors through the base board such that the connector is at the back side of the board. Solder the wires to the modules.
-
-Using zip ties (or nuts and bolts), mount the modules onto the carrier board. I use little plastic spacers for the 8x8 lights panels as they are much thinner that the text 8x8x4 module.
 
 Using zip ties (or nuts and bolts), mount the main pcb onto the back side of carrier board.
 
