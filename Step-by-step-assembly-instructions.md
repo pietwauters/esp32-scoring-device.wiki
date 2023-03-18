@@ -32,7 +32,8 @@ This section describes one possible example of assembling a complete scoring dev
 
 ![IMG_2659](https://user-images.githubusercontent.com/67114377/209471771-24b98806-e606-4bb6-a38e-2fbea0a06453.png)
 
-
+# Assemble the main PCB
+See [for detailed pictures](https://github.com/pietwauters/esp32-scoring-device/wiki/Assemble-the-main-PCB)
 
 # Prepare baseboard
 
@@ -77,6 +78,16 @@ These are children's toys you can find at e.g. IKEA:[PYSSLA Beads](https://www.i
 
 ## Mount the buzzer
 Use Zip ties of nuts and bolts to mount the buzzer on the carrier board
+
+
+
+## Mount the main PCB to the back of the carrier board
+Use zip ties or nuts and bolts:
+
+![IMG_3132 Medium](https://user-images.githubusercontent.com/67114377/226134277-18d9ba90-163d-4a6f-8953-bab086adbe4e.jpeg)
+![IMG_2859 Medium](https://user-images.githubusercontent.com/67114377/226134280-a20c340d-d980-451c-88b5-4e044974e046.jpeg)
+
+
 
 # Prepare container
 
