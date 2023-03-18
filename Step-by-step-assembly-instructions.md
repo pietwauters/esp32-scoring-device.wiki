@@ -92,11 +92,9 @@ Before tightening everything, solder the leads of the buzzer to the PCB.
 # Prepare container
 Use a template to indicate where to drill holes for the banana connectors, and then drill 8mm holes. Then insert the banana connectors and solder the XH2.54 leads to it as shown in the image below:
 
-![IMG_2861 Medium](https://user-images.githubusercontent.com/67114377/226141561-20e002b3-55f8-48bb-9e21-2290f4dce1b2.jpeg)![IMG_2862 Medium](https://user-images.githubusercontent.com/67114377/226141567-58abbe64-5f07-4c02-b4c1-e112de0f6412.jpeg)
-![IMG_3127 Medium 2](https://user-images.githubusercontent.com/67114377/226141625-c6d3bfb5-104d-44d0-a4fd-b4c19d802be3.jpeg)
-
-
-
+![IMG_2861 Medium](https://user-images.githubusercontent.com/67114377/226141675-2d0b89d5-592f-4d7b-935c-7486448f525f.jpeg)
+![IMG_2862 Medium](https://user-images.githubusercontent.com/67114377/226141681-4d085cab-56ad-4cd7-9712-9829cc7a272f.jpeg)
+![IMG_3127 Medium 2](https://user-images.githubusercontent.com/67114377/226141686-0bbc36a1-1b32-42e0-a576-f4144c042dcd.jpeg)
 
 
 
