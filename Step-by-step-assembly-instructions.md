@@ -36,18 +36,13 @@ This section describes one possible example of assembling a complete scoring dev
 
 # Prepare baseboard
 
-In my case I had to chamfer the corners a bit to fit the board into the container. Indicate where to drill holes for mounting modules and wire pass through. I recommend you make a template and use a pin to punch little starting points in the plywood.
+In my case I had to chamfer the corners a bit to fit the board into the container. Indicate where to drill holes for mounting modules and wire pass through. I recommend you make a template and use a pin to punch little starting points in the plywood. Clearly mark where you will have to drill the holes.
 
-![IMG_2662 Medium](https://user-images.githubusercontent.com/67114377/209473142-b5588fd7-cfe8-4b86-83f8-2e674c0ac0d3.png)
-
-Clearly mark where you will have to drill the holes.
-
-![IMG_2663 Medium](https://user-images.githubusercontent.com/67114377/209473176-cafb1065-356d-4add-83ec-63e1146107e1.png)
+![IMG_2662 Medium](https://user-images.githubusercontent.com/67114377/209473142-b5588fd7-cfe8-4b86-83f8-2e674c0ac0d3.png)![IMG_2663 Medium](https://user-images.githubusercontent.com/67114377/209473176-cafb1065-356d-4add-83ec-63e1146107e1.png)
 
 Drill the wholes:
 
 ![IMG_2664 Medium](https://user-images.githubusercontent.com/67114377/209473196-2c1cb20c-e8e0-421f-a1f3-816ab0206760.png)
-
 ![IMG_2665 Medium](https://user-images.githubusercontent.com/67114377/209473247-ae873ea7-e6f6-4e9a-b660-0712368938e4.png)
 
 Optionally: paint the board black
@@ -62,7 +57,11 @@ Some modules come with a little 5 pins header mounted. Unsolder it such that you
 ## Connect the led modules
 
 First, insert the wire leads of the xh2.54 female connectors through the base board such that the connector is at the back side of the board. Solder the wires to the modules.
+
 ![IMG_3131 Medium](https://user-images.githubusercontent.com/67114377/226126386-a6a7189c-0780-4db5-a22b-056d2d4455fc.jpeg)
+![IMG_2848 Medium](https://user-images.githubusercontent.com/67114377/226126664-b109035c-fd09-4263-bd4e-811a55599f84.jpeg)
+
+
 
 
 Using zip ties (or nuts and bolts), mount the modules onto the carrier board. 
