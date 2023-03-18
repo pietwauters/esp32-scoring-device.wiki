@@ -41,7 +41,7 @@ In my case I had to chamfer the corners a bit to fit the board into the containe
 
 ![IMG_2662 Medium](https://user-images.githubusercontent.com/67114377/209473142-b5588fd7-cfe8-4b86-83f8-2e674c0ac0d3.png)![IMG_2663 Medium](https://user-images.githubusercontent.com/67114377/209473176-cafb1065-356d-4add-83ec-63e1146107e1.png)
 
-Drill the wholes:
+Drill the holes:
 
 ![IMG_2664 Medium](https://user-images.githubusercontent.com/67114377/209473196-2c1cb20c-e8e0-421f-a1f3-816ab0206760.png)
 ![IMG_2665 Medium](https://user-images.githubusercontent.com/67114377/209473247-ae873ea7-e6f6-4e9a-b660-0712368938e4.png)
@@ -90,6 +90,11 @@ Before tightening everything, solder the leads of the buzzer to the PCB.
 
 
 # Prepare container
+Use a template to indicate where to drill holes for the banana connectors, and then drill 8mm holes:
+![IMG_2861 Small](https://user-images.githubusercontent.com/67114377/226135081-cc2c5672-d299-44fb-b60d-cd05f43e006b.jpeg)
+![IMG_2862 Small](https://user-images.githubusercontent.com/67114377/226135088-60a68399-fc1f-40c0-9d9e-0acde4cca419.jpeg)
+
+
 
 
 
