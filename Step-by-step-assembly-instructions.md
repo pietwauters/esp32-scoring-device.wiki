@@ -34,7 +34,7 @@ This section describes one possible example of assembling a complete scoring dev
 
 # Assemble the main PCB
 See [for detailed pictures](https://github.com/pietwauters/esp32-scoring-device/wiki/Assemble-the-main-PCB)
-At this point, program the ESP32. (see ...)
+At this point, program the ESP32. (see [detailed instructions](https://github.com/pietwauters/esp32-scoring-device/wiki/Arduino-and-software))
 
 # Prepare baseboard
 
