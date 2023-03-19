@@ -1,4 +1,4 @@
-This page is outdated. I have developed a dedicated app for Android to act as a bidirectional remote control.
+# **This page is outdated. I have developed a dedicated app for Android to act as a bidirectional remote control.**
 [Android App](https://github.com/pietwauters/remotecontrolapp)
 
 
