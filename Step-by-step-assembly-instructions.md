@@ -103,6 +103,7 @@ Make a hole to pass the USB cable through, and connect the USB cable to the ESP3
 
 ![IMG_3135 Medium](https://user-images.githubusercontent.com/67114377/226167766-b6c38ee1-d9ba-4607-a884-453625479055.jpeg)
 ![IMG_3134 Medium](https://user-images.githubusercontent.com/67114377/226167774-ce6f36c8-046b-432c-a6dd-7d2745b9551e.jpeg)
+
 Connect the remaining XH2.54 cable (the one coming from the banana connectors) to the main PCB. now glue the carrier board on top of the spacers. (Depending on the type of glue you used you may have to use a clamp for some time until the glue has completely settled).
 
 ![IMG_3136 Medium](https://user-images.githubusercontent.com/67114377/226168076-bd59cb60-fab0-4127-b38a-eec07db7863d.jpeg)
