@@ -34,6 +34,7 @@ This section describes one possible example of assembling a complete scoring dev
 
 # Assemble the main PCB
 See [for detailed pictures](https://github.com/pietwauters/esp32-scoring-device/wiki/Assemble-the-main-PCB)
+At this point, program the ESP32. (see ...)
 
 # Prepare baseboard
 
@@ -62,9 +63,10 @@ Tie the module with zip ties to the carrier board. Insert one tie through the PC
 
 ## Mount the WS2812B led modules
 
-First, insert the wire leads of the xh2.54 female connectors through the base board such that the connector is at the back side of the board. Solder the wires to the modules such that they are not visible.
+First, insert the wire leads of the xh2.54 female connectors through the base board such that the connector is at the back side of the board. Solder the wires to the modules such that they are not visible. Some panels (depending on e.g. the length of wires) show some random startup behaviour. If that is the case for your panel add a 10k pull-down resistor between V- and Din. In most cases this solves the problem.
 
 ![IMG_3131 Medium](https://user-images.githubusercontent.com/67114377/226126386-a6a7189c-0780-4db5-a22b-056d2d4455fc.jpeg)
+![IMG_3131](https://user-images.githubusercontent.com/67114377/226164997-93478397-a0a7-4bb3-a8e5-306c1d468933.jpg)
 ![IMG_2848 Medium](https://user-images.githubusercontent.com/67114377/226126664-b109035c-fd09-4263-bd4e-811a55599f84.jpeg)
 
 
@@ -97,9 +99,15 @@ Use a template to indicate where to drill holes for the banana connectors, and t
 ![IMG_3127 Medium 2](https://user-images.githubusercontent.com/67114377/226141686-0bbc36a1-1b32-42e0-a576-f4144c042dcd.jpeg)
 
 
+Make a hole to pass the USB cable through, and connect the USB cable to the ESP32 board. Now drill some holes to attach the spacers between the container and the carrier board, and using screws attach them as shown on the pictures below.
+
+![IMG_3135 Medium](https://user-images.githubusercontent.com/67114377/226167766-b6c38ee1-d9ba-4607-a884-453625479055.jpeg)
+![IMG_3134 Medium](https://user-images.githubusercontent.com/67114377/226167774-ce6f36c8-046b-432c-a6dd-7d2745b9551e.jpeg)
+Connect the remaining XH2.54 cable (the one coming from the banana connectors) to the main PCB. now glue the carrier board on top of the spacers. (Depending on the type of glue you used you may have to use a clamp for some time until the glue has completely settled).
+
+![IMG_3136 Medium](https://user-images.githubusercontent.com/67114377/226168076-bd59cb60-fab0-4127-b38a-eec07db7863d.jpeg)
 
 
-
-
+You're all set! Close the lid and start using your scoring device. When you power the device, it will show P-500.
 
 
