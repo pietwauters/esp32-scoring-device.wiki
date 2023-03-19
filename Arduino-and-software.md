@@ -6,7 +6,7 @@ See [installation](https://www.arduino.cc/en/software) instruction for your OS.
 ## Install ESP32 board support
 [This describes how to do it.](https://randomnerdtutorials.com/projects-esp32/)
 
-ATTENTION: 
+**ATTENTION**: 
 When you install the ESP32 Plugin, **DO NOT** use https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json.
 
 **Use** https://dl.espressif.com/dl/package_esp32_index.json
@@ -14,8 +14,10 @@ When you install the ESP32 Plugin, **DO NOT** use https://raw.githubusercontent.
 ## Install Libaries:
 * Adafruit_NeoPixel
 * MD_MAX72xx
+* WiFiManagers
+* List to be completed.
 
-# Build and upload to the board
+# Build the firmware and upload to the board
 Gitclone the software repository into a folder of your choice. 
 Open the .ino sketch in the IDE.
 Connect the board with a USB cable, build and upload.
