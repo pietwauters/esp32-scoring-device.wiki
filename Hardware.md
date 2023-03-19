@@ -1,5 +1,6 @@
 The device is built around an ESP32 development module. There are many modules readily available. When ordering, make sure you have a dual core version. Most of these device have a USB connector that can be used to program the device and supply power to the module.
-[Here](https://github.com/pietwauters/esp32_scoring_device_hardware) you can find KiCad schematics and pcb files using a 30 pins esp32 development board.
+[Here](https://github.com/pietwauters/esp32_scoring_device_hardware) you can find KiCad schematics and pcb files using a 30 pins esp32 development board. On this page you can find the conceptual schematics in case you want to build a prototype of your own e.g. using an experimentation breadboard. On this page are pictures of my first experiments.
+
 ## List of components:
 
 * ESP32 Development kit.
