@@ -1,7 +1,12 @@
-# **This page is outdated. I have developed a dedicated app for Android to act as a bidirectional remote control.**
-[Android App](https://github.com/pietwauters/remotecontrolapp)
+# Remote control 
+I have developed a dedicated app for Android to act as a bidirectional remote control.
+[Android App](https://github.com/pietwauters/remotecontrolapp). Follow the link to get more info.
 
 
+***
+
+***
+# Below part is outdated. 
 At this moment I use a configurable app to send UDP packages.
 You can find it in the Google Play store [here](https://play.google.com/store/apps/details?id=udpcontroller.nomal).
 
@@ -12,3 +17,4 @@ I'm looking for help on building a real dedicated app. If you have experience in
 
 
 You can use the restore backup functionality and use [this backup file](https://github.com/pietwauters/esp32-scoring-device/blob/main/App/ControllerA%20Backup) to make the controller look and work like the image above.
+***
