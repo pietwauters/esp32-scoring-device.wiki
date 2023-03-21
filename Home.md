@@ -46,9 +46,13 @@ Below set of images show Priority for Left, mass Light for the right fencer, Yel
 |![IMG_1978_1](https://user-images.githubusercontent.com/67114377/183071277-3b0afda7-8f54-488c-aa60-8254e5643e96.jpg)|![IMG_1972_1](https://user-images.githubusercontent.com/67114377/183066501-cd1e9673-1876-4d81-89b1-b73248ab1819.jpg)|
 
 
-|Internals of the device being powered from a standard USB power bank.|
+|Internals of the device being powered from a standard USB power bank.(first prototype)|
 |:---:|
 ![IMG_1482](https://user-images.githubusercontent.com/67114377/158803576-4c40cf8a-1e58-449a-ae27-d463768b2942.jpeg)
+![IMG_3137 Small](https://user-images.githubusercontent.com/67114377/226547809-9033ac81-c6cd-47d7-b9c3-af876915b211.jpeg)
+![IMG_3138 Small](https://user-images.githubusercontent.com/67114377/226547822-1f42ec28-f52f-431d-8475-4c206c9af1fb.jpeg)
+
+
 
 
  
