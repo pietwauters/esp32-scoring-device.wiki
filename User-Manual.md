@@ -13,29 +13,27 @@ On foil or sabre, when **both** fencers are disconnected for a long time (more t
 
 In this use case the remote control app is running on a device directly connected to the scoring machine's access point. No other networking is involved.
  
-## Step1: Connect to Access Point
-Open the WiFi setting on your mobile device. Look for a network named ESP32_XX (where XX is the number of the scoring machine) and connect to it using the provided password. (The password can be changed in the file FPA422Handler.cpp)
+## Step1: Connect to the devices Access Point
+Open the WiFi setting on your mobile device. Look for a network named Piste_XYZ (where XYZ is the number of the scoring machine) and connect to it using the provided password. 
+
 If you use the code as-is, the defaults are:
-
-|Network credentials|Example QR Code|
-|:---:|:---:|
-|**SSID:** ESP32_01 **Passwd:** 010419671|![Brooddoos1 (6)](https://user-images.githubusercontent.com/67114377/174474363-677fad91-ec61-445a-836b-4763d476634e.png)
-|
-
-
+* password = 01041967.
+* PisteNr is Piste_500.
 
 ## Step2: Open the remote control app
+The remote control app has multiple screens that can be reached by swiping up, down, left or right. (See ...)
+The main screen has one big Start/stop button to control the timer, buttons to change the score, a reset button and a button to go to the next period or pause.
 
-![Screenshot_2022-05-29-17-35-57](https://user-images.githubusercontent.com/67114377/170878932-c83d6e90-8269-4dac-9e54-ed4ccc8a18f3.png)
 
-As soon as you press any button on the remote control, the text display will start to alternate between score, time and period. This shows that at least one remote control is connected to the device. 
+As soon as the remote control is connected, the text display will start to alternate between score, time and period. This shows that at least one remote control is connected to the device. 
 
 ## Step3: Select Match type
 
-Select what type of match is happening using the "Mc" (short for match count) button. Pressing the Mc button will cycle between 
+In the remotecontrol app, swipe up to go to the Basic Device Settings tab. Select what type of match is happening using the "cycle match type" button. Pressing this button will cycle between 
 * 1/1 (pools)
 * 1/3 (direct elimination (individual))
 * 1/9 (team events)
+The selection will be shown on the device.
 
 ## Step4: Fence!
 Use the remote to start / stop the timer, awards points, cards, ...
