@@ -1,8 +1,12 @@
-# Use case 1: No remote
+# Introduction
+The scoring device is designed to have no buttons. This makes it easier to have permanent installations without the need for physical access to the device. In general the device selects the correct weapon automatically using a smart detection algorithm (see below).
+When used during training, this is most often enough. When used in competition mode, an Android smartphone can be used as a remote control.
+
+# Use case 1: No remote (training mode)
 
 In its most simplest use case, the scoring device is pure stand alone, not connected to the remote control app. The text display (if available) shows the currently detected weapon.
 When the device is powered up, it starts in **automatic weapon detection mode** in Epee. To switch to a different weapon, both fencers make a hit on valid surface, continuously for about 5 seconds. Both coloured lights will light up, indicating the device has detected that different weapons are connected, and the switch has happened. The text display will indicate the detected weapon. The fencers can now fence normally.
-On foil or sabre, when **both** fencers are disconnected for a long time (more than 1 minute) the device will switch automatically to epee to save power.
+On foil or sabre, when **both** fencers are disconnected for a long time (more than 1 minute) the device will switch automatically to epee to save power and to silence the device.
 
 
 # Use case 2: With remote control app connected to the scoring device access point
@@ -57,4 +61,8 @@ If at the end of the 9th relay, the score is equal, and extra minute is added. S
 The device has an extra timer for unwillingness to fight (UW2F). This is indicated by a "blue" bar in the middle of lights display. Every 10 seconds during which no hit was made, an extra led lights up. When the timers reaches 1 minute, the top of the bar lights up in red, to warn the referee that he should apply the unwillingness to fight rules.
 
 
+# Use case 3: Connected to competition management software using the Cyrano protocol
+
+
+# Use case 4: Repeater mode
 
