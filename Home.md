@@ -52,8 +52,9 @@ Below set of images show Priority for Left, mass Light for the right fencer, Yel
 ![IMG_3137 Small](https://user-images.githubusercontent.com/67114377/226547809-9033ac81-c6cd-47d7-b9c3-af876915b211.jpeg)
 ![IMG_3138 Small](https://user-images.githubusercontent.com/67114377/226547822-1f42ec28-f52f-431d-8475-4c206c9af1fb.jpeg)
 
+|3D Printed Enclosure|
 
-
-
- 
+![IMG_5161](https://github.com/user-attachments/assets/2324a664-fe0f-44d6-ac8a-52740cad79ae)
+![IMG_5169](https://github.com/user-attachments/assets/2f8c7069-3414-4302-bd53-c1bb91091d03)
+![IMG_5170](https://github.com/user-attachments/assets/8e52b31a-8dee-4a2d-9991-e9dfcb1fae94)
 
