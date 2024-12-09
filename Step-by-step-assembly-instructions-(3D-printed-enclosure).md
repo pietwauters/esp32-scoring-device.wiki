@@ -19,7 +19,7 @@ Print the backets for the WS2812b panels (2x) and for the Led Text matrix.
 # Back Panel:
 3D print the back shell. (only one color is needed). Depending on the accuracy of your printer, you may have to cut the M6-0.75 thread in the connector holes yourself. If you purchase a thread cutter, be aware that the tread is ISO-fine profile, meaning it has a pitch of 0.75mm.
 Insert the 7 connctors in the holes.
-Prepare the XH2.54 cable as shown in the picture:
+Prepare the XH2.54 cable as shown in the picture. I use a small piece of heatshrink tube to cover the soldering lip:
 
 ![wires](https://github.com/user-attachments/assets/7e841eb9-6d8b-4d04-8df3-44013a84d0a2)
 
