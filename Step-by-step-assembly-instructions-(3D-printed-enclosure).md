@@ -22,6 +22,10 @@ I recommend that you don't use the USB-C input of the ESP32 development board, b
 # Front Panel:
 Add 4 STL files to your slicer and treat them as multiple parts of the same print. Select transparent filament for the "windows" and black (or any color you like) for the main body.
 Print the backets for the WS2812b panels (2x) and for the Led Text matrix.
+Insert the brass heat inserts using a dedicated tool (or soldering iron if you don't have one).
+Mount the main PCB using 4 M2 screws.
+Mount the Buzzer using 2 M3x15mm screws.
+
 
 # Back Panel:
 3D print the back shell. (only one color is needed). Depending on the accuracy of your printer, you may have to cut the M6-0.75 thread in the connector holes yourself. If you purchase a thread cutter, be aware that the tread is ISO-**fine** profile, meaning it has a pitch of 0.75mm.
