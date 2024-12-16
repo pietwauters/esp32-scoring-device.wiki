@@ -2,6 +2,10 @@ Start with the shortest components first:
 first the wire bridge(on the bottom side of the PCB), then the resistors, (optionally the female headers for the ESP32 module, you can solder the modules also directly on the main PCB), then the 100nF capacitors, then the BC337 transistor,(optionally) the xh2.54 headers including the first 2 of J4 for 5V supply. Be carefull to mount the XH-2.54 connectors correctly. These are made such that the counter part only fits in one direction. 
 Next, mount the 470uF capacitors and finally plug in the ESP32 module into the headers or solder it directly on the PCB.
 
+
+See also: https://youtu.be/ay1NBKNb2rA
+
+
 ![IMG_2828_2 Small](https://user-images.githubusercontent.com/67114377/226133511-2c64dd78-5289-4e0b-a120-e44d5ec29e10.jpeg)
 ![IMG_2831 Small](https://user-images.githubusercontent.com/67114377/226133518-ce37c87c-a4d8-420e-96d1-e90e0ce5202d.jpeg)
 ![IMG_2832 Small](https://user-images.githubusercontent.com/67114377/226133521-b9c60a08-3a56-4724-85aa-6ac55a595784.jpeg)
