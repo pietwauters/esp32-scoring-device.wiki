@@ -37,6 +37,7 @@ The selection will be shown on the device.
 
 ## Step4: Fence!
 Use the remote to start / stop the timer, awards points, cards, ...
+The screen for the cards and priority is accessed by swiping left from the main screen.
 
 When the timer is running, this is indicated by fast blinking of the ":". Only the time is shown. When the timer is not running, the ":" is steady, and the text display cycles between time, score and period.
 
