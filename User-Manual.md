@@ -11,7 +11,7 @@ On foil or sabre, when **both** fencers are disconnected for a long time (more t
 
 # Use case 2: With remote control app connected to the scoring device's access point
 
-In this use case the remote control app is running on an android device directly connected to the scoring machine's access point. No other networking is involved.
+In this use case the remote control app is running on an android device directly connected to the scoring machine's access point. No other networking is involved so there is no need for a global WiFi network.
  
 ## Step1: Connect to the devices Access Point
 Open the WiFi setting on your mobile device. Look for a network named Piste_XYZ (where XYZ is the number of the scoring machine) and connect to it using the provided password. 
