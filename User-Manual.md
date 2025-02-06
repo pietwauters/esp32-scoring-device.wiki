@@ -57,7 +57,7 @@ At the end of every relay, the timer is reset to 3 minutes (cards that have been
 If at the end of the 9th relay, the score is equal, and extra minute is added. See also Pools.
 
 ## Non combativité (unwillingness to fight, passivity)
-The device has an extra timer for unwillingness to fight (UW2F). This is indicated by a "blue" bar in the middle of lights display. Every 10 seconds during which no hit was made, an extra led lights up. When the timers reaches 1 minute, the top of the bar lights up in red, to warn the referee that he should apply the unwillingness to fight rules.
+The device has an extra timer for unwillingness to fight (UW2F). This is indicated by a "blue" bar in the middle of the lights display. Every 10 seconds during which no hit was made, an extra led lights up. When the timers reaches 1 minute, the top of the bar lights up in red, to warn the referee that he should apply the unwillingness to fight rules.
 
 
 # Use case 3: Connected to competition management software using the Cyrano protocol
