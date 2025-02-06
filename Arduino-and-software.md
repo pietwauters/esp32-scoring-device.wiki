@@ -9,6 +9,8 @@ See [installation](https://www.arduino.cc/en/software) instruction for your OS.
 **ATTENTION**: 
 When you install the ESP32 Plugin, **DO NOT** use https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json.
 
+Use Espressif ESP32 board support **1.0.6**. All later versions do not work because of memory restrictions.
+
 **Use** https://dl.espressif.com/dl/package_esp32_index.json
  
 ## Install Libaries:
