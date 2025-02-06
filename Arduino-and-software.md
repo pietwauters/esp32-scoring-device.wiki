@@ -25,3 +25,5 @@ Open the .ino sketch in the IDE.
 Connect the board with a USB cable, build and upload.
 
 If you have trouble connecting to the board, press the boot button on the right of the micro USB connector.
+
+After this initial firmware flashing, Over the Air (OTA) updates are supported and there is no need to physically connect the ESP to your PC anymore.
