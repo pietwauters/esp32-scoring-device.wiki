@@ -1,5 +1,5 @@
 # Use precompiled binary
-If you don't want to build from source, you can use a tool like [Esp Launchpad](https://espressif.github.io/esp-launchpad/) to program the ESP32 for the first time. You can find [the binaries here](https://github.com/pietwauters/esp32-scoring-device/tree/main/build/esp32.esp32.esp32). The  You will need a USB connection from the board to your PC. You only have to perform this step once. After the initial programming, you can use over the air (OTA) updates to update your device without the need for physical access to the USB port.
+If you don't want to build from source, you can use a tool like [Esp Launchpad](https://espressif.github.io/esp-launchpad/) to program the ESP32 for the first time. You can find [the binaries here](https://github.com/pietwauters/esp32-scoring-device/tree/main/binaries/ESP%20Launchpad). In ESP Launchpad, program this single binary at location 0x00. You will need a USB connection from the board to your PC. You only have to perform this step once. After the initial programming, you can use over the air (OTA) updates to update your device without the need for physical access to the USB port.
 
 # Prerequisites for manual building from source and uploading
 You'll need some basic experience with Arduino for ESP32. [This](https://randomnerdtutorials.com/projects-esp32/) is a good starting point.
